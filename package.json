@@ -1,0 +1,47 @@
+{
+  "name": "humanome-mcp",
+  "mcpName": "co.humanome/humanome",
+  "version": "1.0.3",
+  "description": "MCP server for the Humanome 3D human anatomy atlas: 29 read-only tools for 3D anatomy picture quizzes, histology slides, structure & muscle OIA lookup, clinical licensing pathways (USMLE, UKMLA/PLAB, MCCQE/AMC, PANCE, NCLEX), and 3D diagrams.",
+  "type": "module",
+  "bin": {
+    "humanome-mcp": "bin/humanome-mcp.js"
+  },
+  "files": [
+    "bin/humanome-mcp.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "anatomy",
+    "3d-anatomy",
+    "human-anatomy",
+    "medical-education",
+    "nursing",
+    "histology",
+    "usmle",
+    "ukmla",
+    "plab",
+    "mccqe",
+    "pance",
+    "nclex",
+    "humanome",
+    "claude-desktop",
+    "cursor"
+  ],
+  "author": "O-mega Enterprise, Inc. <hello@humanome.co>",
+  "license": "MIT",
+  "homepage": "https://humanome.co/connect",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/founden-bot/humanome-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/founden-bot/humanome-mcp/issues"
+  }
+}
