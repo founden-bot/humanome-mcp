@@ -1,8 +1,8 @@
 {
   "name": "humanome-mcp",
   "mcpName": "co.humanome/humanome",
-  "version": "1.0.3",
-  "description": "MCP server for the Humanome 3D human anatomy atlas: 29 read-only tools for 3D anatomy picture quizzes, histology slides, structure & muscle OIA lookup, clinical licensing pathways (USMLE, UKMLA/PLAB, MCCQE/AMC, PANCE, NCLEX), and 3D diagrams.",
+  "version": "1.0.4",
+  "description": "MCP server for the Humanome 3D human anatomy atlas: 29 read-only tools for 3D anatomy picture quizzes, histology slides, structure & muscle OIA lookup, year-round clinical & surgical licensing pathways (USMLE, COMLEX OMM, MRCS Part A, UKMLA/PLAB, MCCQE/AMC, GAMSAT, PANCE, NCLEX), and 3D diagrams.",
   "type": "module",
   "bin": {
     "humanome-mcp": "bin/humanome-mcp.js"
@@ -25,6 +25,10 @@
     "nursing",
     "histology",
     "usmle",
+    "comlex",
+    "mrcs",
+    "gamsat",
+    "surgical-anatomy",
     "ukmla",
     "plab",
     "mccqe",
