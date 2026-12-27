@@ -4,6 +4,12 @@ Zero-auth Model Context Protocol (MCP) server for the **[Humanome](https://human
 
 Connect Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot, or any stdio MCP client to all **29 read-only Humanome 3D anatomy tools** in one command, with no API key required.
 
+## Try online on Glama
+
+You can browse all 29 Humanome 3D anatomy MCP tools, inspect their schemas and quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Humanome Glama MCP listing](https://glama.ai/mcp/connectors/co.humanome/humanome):
+
+[![Humanome MCP server on Glama](https://glama.ai/mcp/connectors/co.humanome/humanome/badges/score.svg)](https://glama.ai/mcp/connectors/co.humanome/humanome)
+
 ## Quick start (stdio via `npx`)
 
 ### Claude Desktop (`claude_desktop_config.json`)
