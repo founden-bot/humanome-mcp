@@ -4,12 +4,6 @@ Zero-auth Model Context Protocol (MCP) server for the **[Humanome](https://human
 
 Connect Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot, or any stdio MCP client to all **29 read-only Humanome 3D anatomy tools** in one command, with no API key required.
 
-## Try online on Glama
-
-You can browse all 29 Humanome 3D anatomy MCP tools, inspect their schemas and quality score, and test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) on the [Humanome Glama MCP listing](https://glama.ai/mcp/connectors/co.humanome/humanome):
-
-[![Humanome MCP server on Glama](https://glama.ai/mcp/connectors/co.humanome/humanome/badges/score.svg)](https://glama.ai/mcp/connectors/co.humanome/humanome)
-
 ## Quick start (stdio via `npx`)
 
 ### Claude Desktop (`claude_desktop_config.json`)
@@ -38,6 +32,18 @@ You can browse all 29 Humanome 3D anatomy MCP tools, inspect their schemas and q
 }
 ```
 
+### Gemini CLI (`~/.gemini/settings.json`)
+
+```json
+{
+  "mcpServers": {
+    "humanome": {
+      "httpUrl": "https://humanome.co/mcp"
+    }
+  }
+}
+```
+
 ### Direct Streamable HTTP (no local bridge needed)
 
 Clients that support remote Streamable HTTP MCP servers can connect directly to:
@@ -48,7 +54,7 @@ Clients that support remote Streamable HTTP MCP servers can connect directly to:
 ## What you can do with Humanome MCP
 
 - **3D anatomy picture quizzes & histology slides**: quiz medical, nursing, PA, PT, and A&P students on 1,379 bones, muscles, nerves, blood vessels, brain structures, and real microscope slides.
-- **Clinical licensing & international exam pathways**: structured anatomy localization blueprints and 3D spotters for USMLE, PANCE, NCLEX, NPTE, UKMLA / PLAB / MRCS, MCCQE / AMC, plus native Spanish (`/es`), German (`/de`), French (`/fr`), and Portuguese (`/pt`) editions.
+- **Clinical & surgical licensing pathways (9 tracks, 36 board localizations)**: structured anatomy localization blueprints, COMLEX Level 1 sympathetic viscerosomatic (T1-L2) map, Royal College of Surgeons MRCS Part A surgical triangles table, and 3D spotters for USMLE Step 1, COMLEX Level 1, MRCS Part A, NCLEX-RN, PANCE/PANRE, NPTE, INBDE/NBDHE, UKMLA/PLAB, MCCQE, AMC, and GAMSAT, plus native Spanish (`/es`), German (`/de`), French (`/fr`), Italian (`/it/esame-orale-anatomia`), and Portuguese (`/pt`) editions.
 - **Structure & muscle OIA lookup**: look up any bone, bone marking, muscle (origin, insertion, action, innervation), nerve, vessel, or organ with direct 3D viewer links.
 - **Labeled 3D anatomy diagrams & teaching tools**: generate anatomically accurate labeled diagrams, zero-login Canvas / Blackboard / Moodle 3D embeds, chairside clinician views, dental/facial anatomy workbenches, and 3D figure-drawing references.
 
@@ -91,7 +97,8 @@ Clients that support remote Streamable HTTP MCP servers can connect directly to:
 - Interactive 3D body & quizzes: https://humanome.co
 - Clinical licensing anatomy hub (UKMLA, MCCQE, USMLE, PANCE, NCLEX, NPTE): https://humanome.co/clinical-licensing-anatomy
 - Native-language 3D anatomy hubs: [Spanish](https://humanome.co/es), [German](https://humanome.co/de), [French](https://humanome.co/fr), [Portuguese](https://humanome.co/pt)
-- Open machine-readable JSON & Markdown feeds: https://humanome.co/anatomy-reference-feeds
+- Open machine-readable JSON & Markdown feeds (CC BY-SA 4.0): https://humanome.co/anatomy-reference-feeds
+- Open Clinical & Surgical Anatomy Localization Benchmark (JSON/JSONL/CSV): https://github.com/founden-bot/humanome-open-anatomy-study-packs-2027/releases/tag/v2027.10-mrcs-comlex-gamsat-clinical-benchmark
 - Connect & MCP documentation: https://humanome.co/connect
 
 ## Configuration
