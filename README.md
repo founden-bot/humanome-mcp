@@ -113,3 +113,19 @@ Clients that support remote Streamable HTTP MCP servers can connect directly to:
 All 29 tools are read-only over Humanome's public anatomy reference catalog. Never pass patient-identifying health records into MCP tool calls (for MRI/CT/X-ray report visualization, send users to https://humanome.co/scan-report where reports stay on their own device).
 
 MIT License - O-mega Enterprise, Inc.
+
+## Remote OAuth 2.1 Endpoint, Open Buyer Guides & Storefronts (2027)
+
+- **Remote Streamable HTTP MCP (with optional OAuth 2.1 + 1-click study-pack & artist-rig checkout):** `https://humanome.co/api/mcp` (connect via `https://humanome.co/api/mcp/connect`; zero-auth directory endpoint remains `https://humanome.co/mcp`).
+- **Open Machine-Readable Buyer Guides (CC BY-SA 4.0, CORS-open):**
+  - Markdown: https://humanome.co/feeds/3d-anatomy-buyer-guide.md
+  - JSON: https://humanome.co/feeds/3d-anatomy-buyer-guide.json
+- **Spring 2027 Student & Nursing Buyer's Guide (Visible Body, Complete Anatomy, Kenhub, BioDigital vs. Humanome):** https://humanome.co/spring-2027-anatomy-guide
+- **Spring 2027 Printable Exam Pack Bundles (one-time PDF, no account):**
+  - Stripe 1-click bundles ($9.99 to $24.99): https://humanome.co/final-exam-packs
+  - A&P 1 & 2 Complete Bundle ($12.99): [Gumroad](https://humanome.gumroad.com/l/spring-2027-ap-complete-bundle) | [itch.io](https://humanome.itch.io/spring-2027-ap-study-bundle)
+  - TEAS 7 & HESI A2 Nursing Bundle ($9.99): [Gumroad](https://humanome.gumroad.com/l/spring-2027-teas-hesi-anatomy-pack)
+- **3D Artists, Sculptors & Game Developers (Rigged Anatomy Models & Pose Apps Compared):** https://humanome.co/anatomy-for-artists/rigged-anatomy-models
+  - Rigged Blender Anatomy Model ($29, tested in Blender 4.5 LTS & 5.3): [Details](https://humanome.co/anatomy-for-artists/blender-anatomy-model) | [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-blender) | [itch.io](https://humanome.itch.io/anatomy-figure-blender)
+  - Rigged FBX, GLB & OBJ Anatomy Figure ($29, 31 poses, 6 motions, tested in Blender 4.5 LTS & 5.3, Godot 4.8, three.js): [Details](https://humanome.co/anatomy-for-artists/fbx-anatomy-model) | [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-fbx) | [itch.io](https://humanome.itch.io/anatomy-figure-fbx)
+  - Anatomy Pose Offline Desktop App ($24.99 once for Windows, Mac & Linux): [Details](https://humanome.co/anatomy-for-artists/pose-app) | [Gumroad](https://humanome.gumroad.com/l/anatomy-pose) | [itch.io](https://humanome.itch.io/anatomy-pose)
