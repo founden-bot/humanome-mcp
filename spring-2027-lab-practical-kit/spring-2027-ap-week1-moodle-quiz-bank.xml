@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q1</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which plane divides the body into equal left and right halves?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>A midsagittal plane runs along the midline. Explore 3D planes & landmarks free at https://humanome.co/anatomy-lab-practical</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Midsagittal (median) plane]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Frontal (coronal) plane]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Transverse plane]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Oblique plane]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q2</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which vertebra bears the dens (odontoid process) allowing head rotation?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>The dens of C2 articulates with the anterior arch of C1. Inspect the 3D spine free at https://humanome.co/spine-anatomy</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Axis (C2)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Atlas (C1)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[C7 (vertebra prominens)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[T1]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q3</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which ligament prevents anterior translation of the tibia relative to the femur?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Inspect all 39 named knee structures free in 3D at https://humanome.co/knee-anatomy</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Anterior cruciate ligament (ACL)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Posterior cruciate ligament (PCL)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Medial collateral ligament (MCL)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Patellar ligament]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q4</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which heart valve separates the left atrium from the left ventricle?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Practice heart chambers & valves on the 3D heart free at https://humanome.co/anatomy-models/heart</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Mitral (bicuspid) valve]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Tricuspid valve]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Aortic semilunar valve]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Pulmonary semilunar valve]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q5</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which cranial nerve passes through the cribriform plate of the ethmoid bone?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Study all 12 cranial nerves & skull foramina at https://humanome.co/cranial-nerves-chart</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[CN I (Olfactory nerve)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[CN II (Optic nerve)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[CN V (Trigeminal nerve)]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[CN VII (Facial nerve)]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q6</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the correct sequence of urine drainage from a renal papilla to the ureter?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Inspect the cut-open 3D human kidney free at https://humanome.co/kidney-anatomy</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Minor calyx -> Major calyx -> Renal pelvis -> Ureter]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Renal pelvis -> Minor calyx -> Major calyx -> Ureter]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Major calyx -> Minor calyx -> Renal cortex -> Ureter]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Renal pyramid -> Renal column -> Ureter]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q7</text></name>
+    <questiontext format="html"><text><![CDATA[<p>From anterior to posterior, what is the anatomical order of major structures in the female pelvis?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Turn and quiz the 3D female pelvis free at https://humanome.co/female-pelvis-anatomy</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Pubic symphysis -> Bladder -> Uterus -> Rectum -> Sacrum]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Pubic symphysis -> Uterus -> Bladder -> Rectum -> Sacrum]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Sacrum -> Bladder -> Uterus -> Rectum -> Pubis]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Bladder -> Rectum -> Uterus -> Sacrum]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Spring 2027 Lab Practical Q8</text></name>
+    <questiontext format="html"><text><![CDATA[<p>Which bone forms the lateral malleolus of the ankle?</p>]]></text></questiontext>
+    <generalfeedback format="html"><text><![CDATA[<p>Inspect all 57 foot and ankle landmarks free in 3D at https://humanome.co/foot-and-ankle-anatomy</p>]]></text></generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[Fibula]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Tibia]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Talus]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[Calcaneus]]></text></answer>
+  </question>
+</quiz>
