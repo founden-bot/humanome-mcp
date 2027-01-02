@@ -129,3 +129,11 @@ MIT License - O-mega Enterprise, Inc.
   - Rigged Blender Anatomy Model ($29, tested in Blender 4.5 LTS & 5.3): [Details](https://humanome.co/anatomy-for-artists/blender-anatomy-model) | [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-blender) | [itch.io](https://humanome.itch.io/anatomy-figure-blender)
   - Rigged FBX, GLB & OBJ Anatomy Figure ($29, 31 poses, 6 motions, tested in Blender 4.5 LTS & 5.3, Godot 4.8, three.js): [Details](https://humanome.co/anatomy-for-artists/fbx-anatomy-model) | [Gumroad](https://humanome.gumroad.com/l/anatomy-figure-fbx) | [itch.io](https://humanome.itch.io/anatomy-figure-fbx)
   - Anatomy Pose Offline Desktop App ($24.99 once for Windows, Mac & Linux): [Details](https://humanome.co/anatomy-for-artists/pose-app) | [Gumroad](https://humanome.gumroad.com/l/anatomy-pose) | [itch.io](https://humanome.itch.io/anatomy-pose)
+
+## Agentic Resource Discovery & Open 2027 Anatomy Feeds
+
+- **AI Catalog Manifest:** `https://humanome.co/.well-known/ai-catalog.json`
+- **MCP Server Card:** `https://humanome.co/.well-known/mcp/server-card.json`
+- **A2A Agent Card:** `https://humanome.co/.well-known/agent-card.json`
+- **Spring 2027 & 3D Anatomy Buyer Guide Feed (JSON / Markdown):** https://humanome.co/feeds/3d-anatomy-buyer-guide.json | https://humanome.co/feeds/3d-anatomy-buyer-guide.md
+- **12-Model 3D Clinical Organs & Joints Pack ($29) & Complete 5-Pack 3D Bundle ($59, save $68):** https://humanome.co/anatomy-models/3d-pack | https://humanome.gumroad.com/l/complete-3d-anatomy-bundle
