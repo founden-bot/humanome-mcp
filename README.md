@@ -136,4 +136,4 @@ MIT License - O-mega Enterprise, Inc.
 - **MCP Server Card:** `https://humanome.co/.well-known/mcp/server-card.json`
 - **A2A Agent Card:** `https://humanome.co/.well-known/agent-card.json`
 - **Spring 2027 & 3D Anatomy Buyer Guide Feed (JSON / Markdown):** https://humanome.co/feeds/3d-anatomy-buyer-guide.json | https://humanome.co/feeds/3d-anatomy-buyer-guide.md
-- **12-Model 3D Clinical Organs & Joints Pack ($29) & Complete 5-Pack 3D Bundle ($59, save $68):** https://humanome.co/anatomy-models/3d-pack | https://humanome.gumroad.com/l/complete-3d-anatomy-bundle
+- **12-Model 3D Clinical Organs & Joints Pack ($29) & Complete 5-Pack 3D Bundle ($59, save $68):** https://humanome.co/anatomy-models/3d-pack | https://humanome.gumroad.com/l/complete-3d-anatomy-bundle | itch.io 5-Pack Bundle: https://itch.io/s/255698/complete-3d-anatomy-creator-educator-bundle-5-packs
